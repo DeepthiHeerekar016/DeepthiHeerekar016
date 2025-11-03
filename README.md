@@ -1,6 +1,5 @@
 <!-- 🎨 Professional Header Section -->
 <p align="center">
- <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExandkeXQ5d3hkdm1scjRxcHZleWVkZ2xjdW9scW50NWNwY3kweDd5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hpXdHPfFI5wTABdDx9/giphy.gif" alt="Girl coding illustration" width="500"/>
 </p></p>
 
 <h1 align="center">Hi 👋, I'm <strong>Heerekar Deepthi</strong></h1>
